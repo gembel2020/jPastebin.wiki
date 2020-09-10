@@ -1,0 +1,2 @@
+
+examples/http:/iptvstream.xyz:8080/get.php?username=test-0b3e7c&password=841e&type=m3u_plus&output=ts
